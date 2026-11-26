@@ -71,10 +71,14 @@ const formGroups = [
       // TODO(Myra Sitafalwalla): add links or PDFs as they are finalised.
       // Fall Rally was October 5 and is not listed; a permission form for an
       // event that already happened is clutter. Add trips back as they approach.
+      // FLC was November 16-17 and is done. Row kept but closed rather than
+      // deleted, because the trip is recent enough that people still look for
+      // it. Drop the row once RLC takes over the top of this list.
       {
         title: 'Fall Leadership Conference',
         href: '/forms/FLC_Permission_Packet_26.pdf',
-        note: 'Travel itinerary, agenda and parent permission form for the November 16-17 trip to Athens. Print it, have a parent sign it, and turn it in to room 302.',
+        note: 'The November 16-17 trip to Athens has happened. Packet kept for reference.',
+        closed: true,
         external: true
       },
       {

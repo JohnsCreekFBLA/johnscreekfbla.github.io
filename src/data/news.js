@@ -12,11 +12,11 @@
 
 const news = [
   {
-    date: '2026-11-11',
-    title: 'FLC permission packet is posted',
-    body: 'If you are going to the Fall Leadership Conference on November 16 and 17, the travel itinerary, agenda and parent permission form are now on the site. Print it, have a parent sign it, and turn it in to room 302. Luggage drops off outside room 187 the morning we leave.',
-    link: '/forms/FLC_Permission_Packet_26.pdf',
-    linkText: 'Open the packet'
+    date: '2026-11-17',
+    title: 'Chapter took on the Fall Leadership Conference',
+    body: 'Members spent November 16 and 17 at the Classic Center in Athens for FLC, two days of general sessions, leadership workshops, the Battle of the Chapters and the MONOPOLY tournament, plus competitive events and Statesmen testing.',
+    link: '/conferences/FLC',
+    linkText: 'About the conference'
   },
   {
     date: '2026-11-06',
