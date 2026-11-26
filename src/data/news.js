@@ -15,8 +15,8 @@ const news = [
     date: '2026-11-17',
     title: 'Chapter took on the Fall Leadership Conference',
     body: 'Members spent November 16 and 17 at the Classic Center in Athens for FLC, two days of general sessions, leadership workshops, the Battle of the Chapters and the MONOPOLY tournament, plus competitive events and Statesmen testing.',
-    link: '/conferences/FLC',
-    linkText: 'About the conference'
+    link: '/gallery#flc',
+    linkText: 'See the photos'
   },
   {
     date: '2026-11-06',

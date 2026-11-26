@@ -29,6 +29,23 @@
 
 const gallerySections = [
   {
+    id: 'flc',
+    title: 'Fall Leadership Conference',
+    label: 'The Classic Center, Athens, November 2026',
+    folder: 'eventImgs/FLC/FLC_2026',
+    alt: 'Johns Creek FBLA at the Fall Leadership Conference',
+    autoInclude: true,
+    // The group shot is portrait, so the folder sweep would skip it. Listed by
+    // hand on purpose: it is the only picture of the whole chapter from the
+    // trip. The card crops it to a band, clicking opens the full frame.
+    curated: [
+      {
+        src: '/eventImgs/FLC/FLC_2026/flc-2026-group.jpg',
+        alt: 'Johns Creek FBLA members at the Fall Leadership Conference in Athens'
+      }
+    ]
+  },
+  {
     id: 'rally',
     title: 'Fall Motivational Rally',
     label: 'Six Flags Over Georgia, September 2025',
